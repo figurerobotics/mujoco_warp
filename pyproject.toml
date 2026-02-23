@@ -33,20 +33,6 @@ dependencies = [
     "warp-lang>=1.11.0",
 ]
 
-[[tool.uv.index]]
-name = "nvidia"
-url = "https://pypi.nvidia.com/"
-explicit = true
-
-[[tool.uv.index]]
-name = "mujoco"
-url = "https://py.mujoco.org/"
-explicit = true
-
-[tool.uv.sources]
-warp-lang = {index = "nvidia"}
-mujoco = {index = "mujoco"}
-
 [project.optional-dependencies]
 dev = [
     "pre-commit",
